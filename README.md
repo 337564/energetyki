@@ -97,9 +97,9 @@ Bardzo dobry.
 
 -----
 
-# Loprais
+# Loprais 69
 
-## 69 Dakar Energy
+## Dakar Energy
 
 [![Zdjęcie puszki 500ml](https://www.69drink.cz/bundles/app/assets/img/eshop_loprais69.jpg)](https://www.69drink.cz/bundles/app/assets/img/eshop_loprais69.jpg)  
 `⚖️ ★★☆☆☆`
