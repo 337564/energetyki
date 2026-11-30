@@ -86,7 +86,7 @@ Słodko-kwaśno-gorzki, smakuje jak tabletki musujące z multiwitaminą - chemi�
 
 ## Rehab Peach
 
-[![Zdjęcie puszki 500ml](https://gourmettaste.s3.amazonaws.com/item_images/napii-energetichnii-monster-rehab-tea-peach-500ml.webp)](https://gourmettaste.s3.amazonaws.com/item_images/napii-energetichnii-monster-rehab-tea-peach-500ml.webp)  
+[![Zdjęcie puszki 500ml](https://wsrv.nl/?url=https%3A%2F%2Fstatic.carrefour.es%2Fhd_510x_%2Fimg_pim_food%2F582081_00_1.jpg&w=128&h=128&fit=inside)](https://static.carrefour.es/hd_510x_/img_pim_food/582081_00_1.jpg)  
 `⚖️ ★★★★★`
 
 Dosłownie po prostu brzoskwiniowa ice tea z kofeiną. W smaku kompletnie nie czuć że to energetyk; nawet efekty jakoś łagodniej wchodzą, mimo że jego moc to nadal standardowe 32mg/100ml. Zdecydowanie polecam jako ciekawą odmianę.
@@ -108,7 +108,7 @@ Bardzo dobry.
 
 ## Dakar Energy
 
-[![Zdjęcie puszki 500ml](https://www.69drink.cz/bundles/app/assets/img/eshop_loprais69.jpg)](https://www.69drink.cz/bundles/app/assets/img/eshop_loprais69.jpg)  
+[![Zdjęcie puszki 500ml](https://wsrv.nl/?url=https%3A%2F%2Fwww.69drink.cz%2Fbundles%2Fapp%2Fassets%2Fimg%2Feshop_loprais69.jpg&w=128&h=128&fit=inside)](https://www.69drink.cz/bundles/app/assets/img/eshop_loprais69.jpg)  
 `⚖️ ★★☆☆☆`
 
 Kompletnie niegazowany, co biorąc uwagę na (nieco Redbullowy?) smak zakrawa na jakieś nieporozumienie. Niestety nie polecam.
