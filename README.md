@@ -84,6 +84,13 @@ Słodko-kwaśny, z mocnym smakiem jakiegoś tropikalnego owocu (czytając skład
 
 Słodko-kwaśno-gorzki, smakuje jak tabletki musujące z multiwitaminą - chemią przypominającą cytrynę. Raczej dobry?
 
+## Rehab Peach
+
+[![Zdjęcie puszki 500ml](https://gourmettaste.s3.amazonaws.com/item_images/napii-energetichnii-monster-rehab-tea-peach-500ml.webp)](https://gourmettaste.s3.amazonaws.com/item_images/napii-energetichnii-monster-rehab-tea-peach-500ml.webp)  
+`⚖️ ★★★★★`
+
+Dosłownie po prostu brzoskwiniowa ice tea z kofeiną. W smaku kompletnie nie czuć że to energetyk; nawet efekty jakoś łagodniej wchodzą, mimo że jego moc to nadal standardowe 32mg/100ml. Zdecydowanie polecam jako ciekawą odmianę.
+
 -----
 
 # Predator
