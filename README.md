@@ -94,3 +94,14 @@ Słodko-kwaśno-gorzki, smakuje jak tabletki musujące z multiwitaminą - chemi�
 `⚖️ ★★★★★`
 
 Bardzo dobry.
+
+-----
+
+# Loprais
+
+## 69 Dakar Energy
+
+[![Zdjęcie puszki 500ml](https://www.69drink.cz/bundles/app/assets/img/eshop_loprais69.jpg)](https://www.69drink.cz/bundles/app/assets/img/eshop_loprais69.jpg)  
+`⚖️ ★★☆☆☆`
+
+Kompletnie niegazowany, co biorąc uwagę na (nieco Redbullowy?) smak zakrawa na jakieś nieporozumienie. Niestety nie polecam.
